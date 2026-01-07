@@ -1,0 +1,41 @@
+body {
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+#micBtn {
+  font-size: 20px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 50px;
+  background: #ff4081;
+  color: white;
+  cursor: pointer;
+}
+
+#micBtn:active {
+  transform: scale(0.95);
+}
+
+.output {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+#status {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
